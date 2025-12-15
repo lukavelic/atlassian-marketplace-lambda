@@ -12,6 +12,7 @@ const ApiResponseCodec = z.object({
     // TODO
 });
 type ApiResponse = z.infer<typeof ApiResponseCodec>;
+export type ApiResponse = z.infer<typeof ApiResponseCodec>;
 
 const parseRecord = (record: SQSRecord): Payload => {
     try {
