@@ -38,7 +38,7 @@ describe("lambda", () => {
 
         const response = lambdaHandler(event);
 
-        await expect(response).rejects.toThrow('No valid messages');
+        await expect(response).rejects.toThrow('No valid records');
     });
 
     test("input with unexpected JSON payload is rejected", async () => {
