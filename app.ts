@@ -18,7 +18,6 @@ const parseRecord = (record: SQSRecord): Payload => {
     try {
         return PayloadCodec.parse(JSON.parse(record.body));
     } catch (e) {
-        console.log("Failed to parse", e);
         return { addon: "invalid" };
     }
 }
